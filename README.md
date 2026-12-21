@@ -1,4 +1,4 @@
-# 🧠 NomoAI — Backend API
+# 🧠 NomoAI — Backend API (Graduation project at the Information Technology Institute (ITI)).
 
 The core backend of **NomoAI**, an AI-powered platform that delivers home speech-therapy sessions for children with speech impairments, particularly children with Down syndrome, under the supervision of specialized doctors. It is built with **ASP.NET Core 8**, **Vertical Slice Architecture**, and **CQRS**, and it orchestrates a Python **FastAPI** AI service that uses **RAG** for session planning, attempt evaluation, and summaries.
 
@@ -186,10 +186,3 @@ The test project covers the AI client (multipart, retries, error mapping), sessi
 
 - **Frontend (React):** https://github.com/NOMO-AI-2026/NomoAiFrontEnd
 - **AI service (FastAPI):** https://github.com/NOMO-AI-2026/Nomo-ai-service
-
-## 👤 Author
-
-**Khaled Mohammed** — Full-Stack .NET Engineer
-[GitHub](https://github.com/KHALEDMO07) · [LinkedIn](https://www.linkedin.com/in/khaled-mohammed07)
-
-Graduation project at the Information Technology Institute (ITI).
